@@ -1,0 +1,257 @@
+{
+  "basque": [
+    {
+      "name": "basque-01-_E-BX8gd6TM",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "name": "basque-02-sKjBRrt90ag",
+      "w": 1600,
+      "h": 766
+    },
+    {
+      "name": "basque-03--pmswhkcyi8",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "basque-04-mGea3elePmI",
+      "w": 1065,
+      "h": 1600
+    },
+    {
+      "name": "basque-05-Oc2hK0o4Fuk",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "books": [
+    {
+      "name": "books-01-IHQHXj3jv6E",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "books-02-cJukAhcqqLE",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "books-03-0tbVzqmhu1g",
+      "w": 1600,
+      "h": 739
+    }
+  ],
+  "columns": [
+    {
+      "name": "columns-01-qF6C1UDXyN0",
+      "w": 1143,
+      "h": 1600
+    },
+    {
+      "name": "columns-02-tveboMtwZ9c",
+      "w": 952,
+      "h": 1600
+    },
+    {
+      "name": "columns-03-9jNcTRncjgM",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "columns-04-hnkivThmuyQ",
+      "w": 972,
+      "h": 1600
+    },
+    {
+      "name": "columns-05-ZLhiJvB8fxQ",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "court": [
+    {
+      "name": "court-01-_JEiyOfC2y8",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "court-02-gW4y6IPZV2A",
+      "w": 1600,
+      "h": 1042
+    },
+    {
+      "name": "court-03-0LUqdizULdY",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "court-04-8nwM0TyXs7I",
+      "w": 1106,
+      "h": 1600
+    },
+    {
+      "name": "court-05-ICXMkhRdquA",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "court-06-52LVSjj7voc",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "justice": [
+    {
+      "name": "justice-01-yCdPU73kGSc",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "justice-02-DZpc4UY8ZtY",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "justice-03-gYbOFTwcJx4",
+      "w": 1600,
+      "h": 1371
+    },
+    {
+      "name": "justice-04-hEIEbVSNP8w",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "justice-05-pWhx6q22d_I",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "meeting": [
+    {
+      "name": "meeting-01-_XeQ8XEWb4Q",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "meeting-02-NzIV4vOBA7s",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "meeting-03-n95VMLxqM2I",
+      "w": 1600,
+      "h": 1068
+    },
+    {
+      "name": "meeting-04-qFSQFSmfZkA",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "meeting-05-4mEyvORkbN0",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "office": [
+    {
+      "name": "office-01-iPheGw7_UaI",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "pen": [
+    {
+      "name": "pen-01-doplSDELX7E",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "name": "pen-02-OQMZwNd3ThU",
+      "w": 1600,
+      "h": 1068
+    },
+    {
+      "name": "pen-03-y02jEX_B0O0",
+      "w": 1600,
+      "h": 1202
+    },
+    {
+      "name": "pen-04-GJao3ZTX9gU",
+      "w": 1600,
+      "h": 1068
+    },
+    {
+      "name": "pen-05-wB9iWZKwljw",
+      "w": 1600,
+      "h": 1280
+    }
+  ],
+  "portrait": [
+    {
+      "name": "portrait-01-pAtA8xe_iVM",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "portrait-02-WMD64tMfc4k",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "portrait-03-Mum-4dB0VsE",
+      "w": 1349,
+      "h": 1600
+    },
+    {
+      "name": "portrait-04-h5cd51KXmRQ",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "portrait-05-JQ2D4I-2eyw",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "sobremi",
+      "w": 1108,
+      "h": 1419
+    }
+  ],
+  "road": [
+    {
+      "name": "road-01-CH48HIaiT88",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "road-02-s0POmq_KbSU",
+      "w": 1067,
+      "h": 1600
+    },
+    {
+      "name": "road-03-OKkb2btf11E",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "name": "road-04-1jtExSGqIOE",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "road-05-CT_8qZeXx78",
+      "w": 1600,
+      "h": 1067
+    },
+    {
+      "name": "road-06-wG2Scmp7MBc",
+      "w": 1215,
+      "h": 1600
+    }
+  ]
+}

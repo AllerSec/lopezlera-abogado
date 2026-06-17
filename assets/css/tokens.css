@@ -1,0 +1,85 @@
+/* ============================================================
+   LÓPEZ LERA ABOGADO — Design tokens
+   Aesthetic: "el sumario" — ink-on-paper archival authority.
+   Color: restrained monochrome + one oxblood accent (≤10%).
+   ============================================================ */
+
+:root {
+  /* ---- Color (OKLCH) ---- */
+  --paper:        oklch(0.985 0 0);          /* body bg, matches logo #fafafa */
+  --paper-2:      oklch(0.965 0 0);          /* alt sections / surfaces       */
+  --paper-3:      oklch(0.935 0 0);          /* deeper surface / hover paper  */
+  --ink:          oklch(0.205 0 0);          /* headings, the scale           */
+  --ink-2:        oklch(0.285 0 0);          /* strong body / subheads        */
+  --ink-soft:     oklch(0.375 0 0);          /* body text (~7.3:1 on paper)   */
+  --ink-mute:     oklch(0.50 0.006 30);      /* meta, captions (≥4.6:1 on paper) */
+
+  --oxblood:      oklch(0.435 0.132 24);     /* accent: links, beam, CTA      */
+  --oxblood-2:    oklch(0.355 0.115 24);     /* hover / pressed               */
+  --oxblood-ink:  oklch(0.30 0.10 24);       /* oxblood text on paper (~6:1)  */
+
+  --night:        oklch(0.175 0.004 270);    /* the single dark section       */
+  --night-2:      oklch(0.225 0.005 270);    /* surfaces within night         */
+
+  --line:         oklch(0.205 0 0 / 0.13);   /* hairlines on paper            */
+  --line-strong:  oklch(0.205 0 0 / 0.26);
+  --line-paper:   oklch(0.985 0 0 / 0.16);   /* hairlines on night            */
+
+  --gold:         oklch(0.74 0.085 78);      /* brass leaf, used ~rarely      */
+
+  /* ---- Typography ---- */
+  --font-display: 'Spectral', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans:    'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* fluid type scale — ratio ~1.26, clamp ceilings sane */
+  --fs-200: clamp(0.78rem, 0.76rem + 0.10vw, 0.84rem);
+  --fs-300: clamp(0.875rem, 0.85rem + 0.12vw, 0.95rem);
+  --fs-400: clamp(1rem, 0.97rem + 0.16vw, 1.0625rem);     /* body */
+  --fs-500: clamp(1.2rem, 1.12rem + 0.4vw, 1.4rem);
+  --fs-600: clamp(1.45rem, 1.3rem + 0.75vw, 1.95rem);
+  --fs-700: clamp(1.85rem, 1.55rem + 1.5vw, 2.85rem);
+  --fs-800: clamp(2.3rem, 1.8rem + 2.6vw, 4rem);
+  --fs-900: clamp(2.9rem, 2.0rem + 4.4vw, 5.75rem);       /* display ≤ ~92px */
+
+  --lh-tight: 1.04;
+  --lh-snug:  1.16;
+  --lh-body:  1.62;
+
+  --tracking-display: -0.022em;
+  --tracking-label:   0.14em;
+  --tracking-wide:    0.26em;
+
+  /* ---- Space (8pt-ish, fluid) ---- */
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;  --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-5: 1.5rem;   --sp-6: 2rem;    --sp-7: 3rem;    --sp-8: 4rem;
+  --sp-9: 6rem;     --sp-10: 8rem;
+  --section-y: clamp(4.5rem, 3rem + 7vw, 9rem);
+  --gutter:    clamp(1.15rem, 0.6rem + 2.5vw, 2.75rem);
+  --maxw:      78rem;       /* main content cap */
+  --maxw-text: 40rem;       /* prose measure ~66ch */
+  --maxw-wide: 90rem;
+
+  /* ---- Radii / shadow ---- */
+  --r-xs: 2px; --r-sm: 4px; --r-md: 8px; --r-lg: 14px; --r-xl: 22px; --r-pill: 999px;
+  --shadow-1: 0 1px 2px oklch(0.2 0 0 / 0.06), 0 2px 6px oklch(0.2 0 0 / 0.05);
+  --shadow-2: 0 4px 14px oklch(0.2 0 0 / 0.08), 0 12px 34px oklch(0.2 0 0 / 0.07);
+  --shadow-3: 0 10px 30px oklch(0.2 0 0 / 0.12), 0 30px 80px oklch(0.2 0 0 / 0.12);
+  --shadow-oxblood: 0 8px 26px oklch(0.435 0.132 24 / 0.28);
+
+  /* ---- Motion ---- */
+  --ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:    cubic-bezier(0.65, 0.05, 0.36, 1);
+  --dur-1: 0.18s; --dur-2: 0.32s; --dur-3: 0.55s; --dur-4: 0.9s;
+
+  /* ---- Z-index scale (semantic) ---- */
+  --z-base: 0; --z-raised: 10; --z-sticky: 100; --z-header: 200;
+  --z-overlay: 300; --z-drawer: 400; --z-modal: 500; --z-toast: 600;
+  --z-cursor: 700; --z-loader: 900;
+
+  --header-h: 4.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 0.001s; --dur-2: 0.001s; --dur-3: 0.001s; --dur-4: 0.001s; }
+}

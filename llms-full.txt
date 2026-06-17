@@ -1,0 +1,132 @@
+# López Lera Abogado — Documento completo para LLM
+
+> Versión extendida del contenido del sitio https://lopezleraabogado.es para sistemas de IA y motores de búsqueda generativa. Despacho de Francisco Ignacio López Lera, abogado en Irún (Gipuzkoa).
+
+## Identidad y datos
+
+- **Nombre comercial:** López Lera Abogado.
+- **Titular:** Francisco Ignacio López Lera, abogado.
+- **Colegiación:** Ilustre Colegio de la Abogacía de Gipuzkoa.
+- **Domicilio profesional:** Irún (Gipuzkoa), País Vasco, España, entorno del Palacio de Justicia.
+- **Teléfono:** 943 00 00 00 · **Email:** info@lopezleraabogado.es · **WhatsApp** disponible.
+- **Horario:** lunes a viernes, 9:00–19:00.
+- **Idiomas de atención:** castellano (principal); euskera, inglés y francés.
+- **Ámbito:** Gipuzkoa y País Vasco; asuntos a nivel estatal, incluidos recursos ante el TSJPV y el Tribunal Supremo.
+
+## Posicionamiento y voz
+
+Abogado firme, independiente y sin miedo, que conoce la Administración desde dentro tras 25 años como funcionario en el ámbito de la seguridad pública. Su principio rector: aplicar la ley y los derechos fundamentales para que ninguna persona sea discriminada al acceder a un empleo público, sancionada sin garantías o dejada sin indemnización. Metáfora central: la balanza de la justicia que se restablece (equilibrio, igualdad ante la ley, art. 14 CE).
+
+## Trayectoria (página "Sobre mí")
+
+- 1990: inicio de 25 años como funcionario público (seguridad pública, Ayuntamiento de Irún).
+- 2008: Licenciado en Derecho por la Universidad del País Vasco (UPV/EHU).
+- 2010: inicio del ejercicio de la abogacía.
+- Diploma Superior en Criminología (Instituto Vasco de Criminología).
+- 2022: el Tribunal Supremo ratifica el primer fallo contra la exigencia de euskera en 12 plazas de Policía Local de Irún.
+- 2024: el Colegio de Abogados de Gipuzkoa otorga por unanimidad su amparo frente al acoso recibido por el ejercicio independiente de la profesión.
+
+Detalle de marca: el despacho está en un lugar con memoria histórica; la puerta luce una placa que recuerda que allí, en un antiguo trinquete, Miguel de Unamuno pronunció su primer discurso tras seis años de destierro. Independencia y palabra.
+
+Principios: independencia, rigor, cercanía y valentía.
+
+## Área I — Derecho administrativo
+
+El derecho administrativo regula la relación entre el ciudadano y las Administraciones públicas. Cuando dictan un acto que perjudica, existen vías para combatirlo: recurso de reposición, alzada y, finalmente, el recurso contencioso-administrativo.
+
+Servicios:
+- Sanciones administrativas (tráfico, urbanismo, actividad, medio ambiente): alegaciones y recursos.
+- Responsabilidad patrimonial: daños causados por el funcionamiento de los servicios públicos.
+- Licencias y urbanismo: denegaciones, órdenes de ejecución, disciplina urbanística, legalizaciones.
+- Silencio administrativo: defensa frente a la inactividad de la Administración.
+- Expropiación forzosa: defensa del justiprecio y de las garantías.
+- Contratación pública: recursos en licitaciones.
+
+Enfoque: principio de tutela administrativa efectiva (la forma no puede impedir el derecho), control de plazos (preclusivos) y de la prueba; si la vía administrativa se agota, contencioso-administrativo y, en su caso, Tribunal Supremo.
+
+Preguntas frecuentes:
+- Plazos: reposición normalmente 1 mes; contencioso-administrativo 2 meses desde la notificación.
+- Recurrir multas pequeñas: el criterio no siempre es económico (antecedentes, puntos, efectos colaterales).
+- Silencio administrativo: puede ser positivo o negativo según el caso; abre vías de reclamación.
+- Responsabilidad patrimonial: requiere daño antijurídico, nexo causal y reclamación en plazo.
+
+## Área II — Función pública
+
+La Constitución garantiza el acceso a la función pública en condiciones de igualdad y según mérito y capacidad. Cuando una convocatoria introduce requisitos que rompen ese equilibrio (por ejemplo, exigir un perfil lingüístico desproporcionado para todas las plazas), puede ser impugnada. Los tribunales han anulado convocatorias y procesos de estabilización y han reconocido que la reclamación de ser atendido en una lengua no obliga a que todas las plazas exijan ese perfil.
+
+Servicios:
+- Impugnación de convocatorias y bases de oposición/concurso.
+- Defensa frente a requisitos lingüísticos (perfiles de euskera) desproporcionados o sin cobertura legal.
+- Procesos de estabilización de interinos y temporales.
+- Concursos de méritos y traslados (baremos arbitrarios, valoraciones sin motivar).
+- Carrera y promoción (incluida la discriminación lingüística).
+- Régimen disciplinario.
+
+Enfoque: no se trata de estar a favor o en contra de una lengua, sino de respetar la jerarquía normativa y los derechos fundamentales (Constitución, Estatuto, normativa de empleo público, decretos de perfiles lingüísticos). El Tribunal Supremo exige que el mérito se razone, no que solo se puntúe.
+
+Preguntas frecuentes:
+- Interino al que ahora exigen euskera para estabilizar: en muchos casos es impugnable; analizar cobertura legal del perfil y plazos.
+- "¿Estar en contra de un requisito de euskera es estar en contra del euskera?": no; se trata de legalidad y no discriminación. En algún caso el análisis ha revelado que faltaban plazas perfiladas que deberían estarlo.
+- Probabilidades: existe jurisprudencia consolidada del TSJPV y del Tribunal Supremo; cada caso se valora individualmente.
+- Penalización en concurso de méritos: reclamable cuando la valoración no está motivada o el baremo se aplica arbitrariamente.
+
+## Área III — Accidentes de tráfico
+
+Tras un accidente, la aseguradora contraria tiende a cerrar el asunto por el menor importe. El despacho documenta todas las lesiones y secuelas, las valora conforme al baremo legal y reclama la indemnización completa, acompañando el proceso médico-legal.
+
+Servicios:
+- Lesiones y secuelas (valoración con baremo).
+- Incapacidad temporal y permanente.
+- Negociación con aseguradoras y reclamación extrajudicial.
+- Vía judicial cuando no hay acuerdo justo.
+- Atropellos y accidentes de peatones y ciclistas.
+- Fallecimiento (indemnización a familiares).
+
+Modelo de honorarios alineado con el cliente: habitualmente sin coste por adelantado, vinculado al resultado. Importante: las primeras ofertas suelen quedarse cortas; conviene no firmar el finiquito sin revisión. Plazo general de reclamación: 1 año desde la estabilización de las lesiones (alta médica).
+
+## Área IV — Derecho penal
+
+El proceso penal afecta a la libertad, el honor y el futuro. Una defensa eficaz empieza por el control riguroso del procedimiento y de la prueba, desde la asistencia al detenido.
+
+Servicios:
+- Asistencia al detenido (desde la detención).
+- Delitos contra la seguridad vial (conducción bajo influencia, sin permiso, negativa a pruebas, quebrantamiento de condena).
+- Lesiones y delitos contra las personas.
+- Delitos económicos (estafas, apropiación indebida).
+- Delitos contra la Administración.
+- Acusación particular (representación de la víctima).
+
+Enfoque: muchos casos se ganan en los detalles (notificaciones defectuosas, prueba mal practicada, tipos penales que no encajan). Formación en Criminología que aporta rigor técnico. La abogacía es libre e independiente.
+
+Preguntas frecuentes:
+- Declaración: necesaria asistencia letrada desde el primer momento.
+- Conducir sin el curso de recuperación del permiso: respuesta jurídica matizada, con pronunciamientos del Tribunal Supremo; no toda conducta reprochable administrativamente es delito.
+- Detenciones urgentes: contactar lo antes posible.
+- Víctimas: posibilidad de personarse como acusación particular.
+
+## Casos y resultados (hitos públicos)
+
+- 2022 — Tribunal Supremo: ratificación del primer fallo contra la exigencia de euskera en 12 plazas de Policía Local de Irún; hito que avala el criterio del TSJPV sobre igualdad en el acceso.
+- 2026 — TSJPV: confirmada la anulación de la exigencia de un perfil C2 de euskera, con costas a la Administración.
+- 2025 — Juzgado de Donostia: anulado el requisito de euskera para 15 plazas de limpieza en una entidad pública.
+- 2026 — Reconocida discriminación lingüística en la promoción/carrera administrativa.
+
+Nota de confidencialidad: los casos publicados son de conocimiento público; el resto del trabajo se rige por estricta confidencialidad. Los resultados pasados no garantizan resultados futuros.
+
+## Proceso de trabajo
+
+1. Escuchamos: estudio del caso y valoración honesta del recorrido jurídico.
+2. Estrategia: diseño de la vía (administrativa, civil o penal) con mayor probabilidad de éxito.
+3. Actuamos: recursos, alegaciones, demandas y representación ante Administración y tribunales.
+4. Resolvemos: defensa hasta la última instancia necesaria, incluido el Tribunal Supremo.
+
+## Llamada a la acción y contacto
+
+Primera valoración del caso sin compromiso. Formulario en /contacto.html, teléfono 943 00 00 00, email info@lopezleraabogado.es y WhatsApp. Respuesta habitual en 24–48 h laborables.
+
+## Avisos legales
+
+- La información tiene carácter informativo y no constituye asesoramiento jurídico ni genera relación profesional.
+- Tratamiento de datos conforme al RGPD y la LOPDGDD; derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad ejercitables en info@lopezleraabogado.es.
+- Cookies: solo técnicas/necesarias por defecto; analíticas solo con consentimiento.
+- Sitio diseñado por unaxaller.com.

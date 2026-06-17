@@ -1,0 +1,15 @@
+# Impeccable design-hook cache (regenerated locally)
+.impeccable/
+**/.impeccable/
+
+# Local preview / QA artifacts
+.preview/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+
+# Source asset already converted to WebP in assets/img/photos/
+/sobremi.png
